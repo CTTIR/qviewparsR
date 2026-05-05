@@ -43,6 +43,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Raban Heller \email{raban.heller@charite.de} [copyright holder]
   \item Marco Mannes
 }
 
