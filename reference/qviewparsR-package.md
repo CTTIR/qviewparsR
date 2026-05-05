@@ -52,4 +52,7 @@ Useful links:
 
 Authors:
 
+- Raban Heller <raban.heller@charite.de>
+  \[copyright holder\]
+
 - Marco Mannes
