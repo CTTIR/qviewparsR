@@ -2,7 +2,7 @@
 
 ## Authors
 
-- **Raban Heller**. Author, maintainer, copyright holder.
+- **R. Heller**. Author, maintainer, copyright holder.
   
 
 - **Marco Mannes**. Author.
@@ -18,7 +18,7 @@ Project Files*. R package version 1.0.0,
 
     @Manual{,
       title = {qviewparsR: Read .Q-View Multiplex ELISA Project Files},
-      author = {Raban Heller and Marco Mannes},
+      author = {R. Heller and Marco Mannes},
       year = {2026},
       note = {R package version 1.0.0},
       url = {https://github.com/CTTIR/qviewparsR},
