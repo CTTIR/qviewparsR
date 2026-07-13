@@ -55,4 +55,4 @@ Authors:
 - R. Heller <raban.heller@charite.de>
   \[copyright holder\]
 
-- Marco Mannes \[copyright holder\]
+- M. Mannes \[copyright holder\]
