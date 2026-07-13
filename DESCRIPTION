@@ -5,7 +5,7 @@ Authors@R: c(
     person("R.", "Heller",
            email = "raban.heller@charite.de",
            role = c("aut", "cre", "cph")),
-    person("Marco", "Mannes",
+    person("M.", "Mannes",
            role = c("aut", "cph")))
 Description: Pure-R parser for the binary '.Q-View' project file format
     used in chemiluminescent multiplex ELISA plate imaging and

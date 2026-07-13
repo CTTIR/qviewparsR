@@ -13,7 +13,7 @@ bibentry(
   title   = "qviewparsR: Read .Q-View Multiplex ELISA Project Files",
   author  = c(
     person("R.", "Heller"),
-    person("Marco", "Mannes")
+    person("M.", "Mannes")
   ),
   year    = format(Sys.Date(), "%Y"),
   note    = sprintf("R package version %s", vers),
