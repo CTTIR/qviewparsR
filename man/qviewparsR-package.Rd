@@ -39,12 +39,12 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@charite.de} [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
 
 Authors:
 \itemize{
-  \item R. Heller \email{raban.heller@charite.de} [copyright holder]
-  \item M. Mannes [copyright holder]
+  \item R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
+  \item M. Mannes (\href{https://orcid.org/0009-0003-4875-8275}{ORCID}) [copyright holder]
 }
 
 }
