@@ -47,12 +47,13 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@charite.de>
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de>
 () \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@charite.de>
+- R. Heller <raban.heller@uni-ulm.de>
   \[copyright holder\]
 
-- M. Mannes \[copyright holder\]
+- M. Mannes ([ORCID](https://orcid.org/0009-0003-4875-8275)) \[copyright
+  holder\]
