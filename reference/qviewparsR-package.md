@@ -47,12 +47,12 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Raban Heller <raban.heller@charite.de>
+**Maintainer**: R. Heller <raban.heller@charite.de>
 () \[copyright holder\]
 
 Authors:
 
-- Raban Heller <raban.heller@charite.de>
+- R. Heller <raban.heller@charite.de>
   \[copyright holder\]
 
-- Marco Mannes
+- Marco Mannes \[copyright holder\]
