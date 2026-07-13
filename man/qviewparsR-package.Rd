@@ -39,12 +39,12 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Raban Heller \email{raban.heller@charite.de} [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@charite.de} [copyright holder]
 
 Authors:
 \itemize{
-  \item Raban Heller \email{raban.heller@charite.de} [copyright holder]
-  \item Marco Mannes
+  \item R. Heller \email{raban.heller@charite.de} [copyright holder]
+  \item Marco Mannes [copyright holder]
 }
 
 }
