@@ -4,7 +4,8 @@ Version: 1.1.0
 Authors@R: c(
     person("R.", "Heller",
            email = "raban.heller@uni-ulm.de",
-           role = c("aut", "cre", "cph")),
+           role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin")),
     person("M.", "Mannes",
            role = c("aut", "cph"),
            comment = c(ORCID = "0009-0003-4875-8275")))
