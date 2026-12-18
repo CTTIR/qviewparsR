@@ -134,12 +134,11 @@ blockquote { border-left: 3px solid var(--qv-fg);
              background: var(--qv-card); margin: 1rem 0; }
 hr { border: 0; border-top: 1px solid var(--qv-line); margin: 1.5rem 0; }
 </style>
-<p>A <code>.Q-View</code> file is a single-file binary container that
-bundles a plain-text manifest, an embedded H2 SQL database with project
-metadata / analyte panel / sample assignments / replicate pixel
-intensities (and – when generated – a fully rendered CSV report stored
-as a CLOB), and one or more LOB segments holding the raw
-chemiluminescent plate images.</p>
+<p>A <code>.Q-View</code> file is a single binary container comprising a
+plain-text manifest, an embedded H2 SQL database with project metadata /
+analyte panel / sample assignments / replicate pixel intensities (and –
+when generated – a fully rendered CSV report stored as a CLOB), and one
+or more LOB segments holding the raw chemiluminescent plate images.</p>
 <p><code>qviewparsR</code> extracts the available embedded report fields
 as tidy tibbles. It does not reconstruct database transactions or
 extract raw images. There is no Java runtime, no H2 database driver, no
@@ -431,8 +430,8 @@ a parsed object drops straight into a dplyr / ggplot2 pipeline:</p>
 <h2 id="visualisation">Visualisation<a class="anchor" aria-label="anchor" href="#visualisation"></a>
 </h2>
 <p>The <code><a href="../reference/plot.qview.html">plot.qview()</a></code> method offers three quick-look views.
-Plate and intensity maps use viridis palettes; the scatterplot compares
-replicate pairs:</p>
+The plate and intensity maps use viridis palettes. Replicate pairs are
+compared in the scatterplot:</p>
 <div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="va">qv</span>, type <span class="op">=</span> <span class="st">"plate_map"</span><span class="op">)</span>          <span class="co"># 96-well plate, fill = well type</span></span></code></pre></div>
 <p><img src="qviewparsR_files/figure-html/plots-1.png" class="r-plt" alt="Synthetic 96-well plate showing standard, negative, sample, control and unassigned wells." width="672" style="display: block; margin: auto;"></p>
