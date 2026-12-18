@@ -79,12 +79,11 @@ hr { border: 0; border-top: 1px solid var(--qv-line); margin: 1.5rem 0; }
 </style>
 ```
 
-A `.Q-View` file is a single-file binary container that bundles a
-plain-text manifest, an embedded H2 SQL database with project
-metadata / analyte panel / sample assignments / replicate pixel
-intensities (and -- when generated -- a fully rendered CSV report
-stored as a CLOB), and one or more LOB segments holding the raw
-chemiluminescent plate images.
+A `.Q-View` file is a single binary container comprising a plain-text
+manifest, an embedded H2 SQL database with project metadata / analyte panel /
+sample assignments / replicate pixel intensities (and -- when generated -- a
+fully rendered CSV report stored as a CLOB), and one or more LOB segments
+holding the raw chemiluminescent plate images.
 
 `qviewparsR` extracts the available embedded report fields as tidy tibbles.
 It does not reconstruct database transactions or extract raw images. There is no Java runtime, no H2 database driver, no
@@ -211,8 +210,9 @@ qv |>
 
 ## Visualisation
 
-The `plot.qview()` method offers three quick-look views. Plate and intensity
-maps use viridis palettes; the scatterplot compares replicate pairs:
+The `plot.qview()` method offers three quick-look views. The plate and
+intensity maps use viridis palettes. Replicate pairs are compared in the
+scatterplot:
 
 ```{r plots, eval = requireNamespace("ggplot2", quietly = TRUE), fig.alt = c("Synthetic 96-well plate showing standard, negative, sample, control and unassigned wells.", "Replicate-one pixel intensity by well for synthetic Ba and Bb measurements; fill encodes intensity on the shared PI scale.", "Synthetic Ba and Bb replicate-two versus replicate-one pixel intensities, with a dashed identity line in each panel.")}
 plot(qv, type = "plate_map")          # 96-well plate, fill = well type
