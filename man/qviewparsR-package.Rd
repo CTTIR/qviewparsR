@@ -41,11 +41,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (\href{https://orcid.org/0000-0001-8006-9742}{ORCID}) (affiliation: Ulm University) [copyright holder]
 
 Authors:
 \itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
+  \item R. Heller \email{raban.heller@uni-ulm.de} (\href{https://orcid.org/0000-0001-8006-9742}{ORCID}) (affiliation: Ulm University) [copyright holder]
   \item M. Mannes (\href{https://orcid.org/0009-0003-4875-8275}{ORCID}) [copyright holder]
 }
 

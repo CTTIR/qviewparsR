@@ -1,6 +1,8 @@
 ---
 title: "Reading and analysing .Q-View files with qviewparsR"
-author: "R. Heller and M. Mannes"
+author:
+  - "R. Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))"
+  - "M. Mannes ([ORCID 0009-0003-4875-8275](https://orcid.org/0009-0003-4875-8275))"
 output:
   rmarkdown::html_vignette:
     css: null
@@ -12,6 +14,13 @@ resource_files:
   - figures/logo.svg
   - figures/logo-dark.svg
 ---
+
+```{=html}
+<div class="qv-dois">
+  <a href="https://doi.org/10.32614/CRAN.package.qviewparsR"><span>CRAN DOI</span> 10.32614/CRAN.package.qviewparsR</a>
+  <a href="https://doi.org/10.5281/zenodo.21395352"><span>Zenodo DOI · v1.0.0</span> 10.5281/zenodo.21395352</a>
+</div>
+```
 
 <!-- cttir-vignette-logo: start -->
 <style>
@@ -76,6 +85,19 @@ blockquote { border-left: 3px solid var(--qv-fg);
              padding: .25rem .9rem; color: var(--qv-fg);
              background: var(--qv-card); margin: 1rem 0; }
 hr { border: 0; border-top: 1px solid var(--qv-line); margin: 1.5rem 0; }
+.qv-dois { display: grid; justify-items: start; gap: .35rem; margin-bottom: 1.25rem; }
+.qv-dois a, .qv-dois a:visited {
+  display: flex; align-items: center; gap: .65em; padding-right: .65em;
+  font-size: clamp(.75rem, 3.15vw, .85rem); color: white; background: #12659b; border-radius: .25rem;
+  text-decoration: none; overflow-wrap: anywhere;
+}
+.qv-dois span { flex: none; align-self: stretch; padding: .2em .65em; background: #444;
+                border-radius: .25rem 0 0 .25rem; }
+.qv-dois a:hover, .qv-dois a:focus { text-decoration: underline; }
+@media (max-width: 36rem) {
+  h4.author { font-size: .9rem; }
+  h4.author a { white-space: nowrap; }
+}
 </style>
 ```
 

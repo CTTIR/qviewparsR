@@ -1,5 +1,6 @@
 # qviewparsR <picture class="cttir-readme-logo"><source class="cttir-logo-dark-source" media="(prefers-color-scheme: dark)" srcset="man/figures/logo-with-name-dark.png" /><img src="man/figures/logo-with-name.png" align="right" alt="qviewparsR logo" width="120" height="139" /></picture>
 
+[![CRAN DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.qviewparsR-1f6feb.svg)](https://doi.org/10.32614/CRAN.package.qviewparsR)<br>
 [![Zenodo DOI: 10.5281/zenodo.21395352](man/figures/doi-zenodo.svg)](https://doi.org/10.5281/zenodo.21395352)
 
 <!-- badges: start -->
@@ -10,7 +11,6 @@
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/qviewparsR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/qviewparsR?branch=main)
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CRAN DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.qviewparsR-1f6feb.svg)](https://doi.org/10.32614/CRAN.package.qviewparsR)
 <!-- badges: end -->
 
 `qviewparsR` is a pure-R parser for the binary `.Q-View` project file
@@ -264,7 +264,7 @@ latest archived release; the archived 1.0.0 snapshot keeps its own version DOI
 
 > Heller R, Mannes M (2026). _qviewparsR: Read .Q-View Multiplex ELISA
 > Project Files_.
-> doi:[10.32614/CRAN.package.qviewparsR](https://doi.org/10.32614/CRAN.package.qviewparsR).
+> [doi:10.32614/CRAN.package.qviewparsR](https://doi.org/10.32614/CRAN.package.qviewparsR).
 > R package version 1.1.0,
 > <https://CRAN.R-project.org/package=qviewparsR>.
 
