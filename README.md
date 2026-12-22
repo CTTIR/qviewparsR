@@ -1,7 +1,7 @@
 # qviewparsR <picture class="cttir-readme-logo"><source class="cttir-logo-dark-source" media="(prefers-color-scheme: dark)" srcset="man/figures/logo-with-name-dark.png" /><img src="man/figures/logo-with-name.png" align="right" alt="qviewparsR logo" width="120" height="139" /></picture>
 
 [![CRAN DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.qviewparsR-1f6feb.svg)](https://doi.org/10.32614/CRAN.package.qviewparsR)<br>
-[![Zenodo DOI: 10.5281/zenodo.21395352](man/figures/doi-zenodo.svg)](https://doi.org/10.5281/zenodo.21395352)
+[![Zenodo DOI: 10.5281/zenodo.24426420](man/figures/doi-zenodo.svg)](https://doi.org/10.5281/zenodo.24426420)
 
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/qviewparsR)](https://CRAN.R-project.org/package=qviewparsR)
@@ -259,8 +259,8 @@ returned object.
 
 If you use `qviewparsR` in academic work, please cite the CRAN release.
 `CITATION.cff` uses the Zenodo concept DOI, which always resolves to the
-latest archived release; the archived 1.0.0 snapshot keeps its own version DOI
-(below). For an unreleased source snapshot, also record its Git commit.
+latest archived release. The Zenodo citation below identifies version 1.1.0.
+For an unreleased source snapshot, also record its Git commit.
 
 > Heller R, Mannes M (2026). _qviewparsR: Read .Q-View Multiplex ELISA
 > Project Files_.
@@ -285,15 +285,15 @@ To cite a specific archived source snapshot instead, use the Zenodo
 software DOI:
 
 ```bibtex
-@software{heller_2026_21395352,
+@software{heller_2026_24426420,
   author    = {Heller, R. and Mannes, M.},
   title     = {qviewparsR: Read .Q-View Multiplex ELISA Project Files},
-  month     = jul,
+  month     = dec,
   year      = 2026,
   publisher = {Zenodo},
-  version   = {1.0.0},
-  doi       = {10.5281/zenodo.21395352},
-  url       = {https://doi.org/10.5281/zenodo.21395352},
+  version   = {1.1.0},
+  doi       = {10.5281/zenodo.24426420},
+  url       = {https://doi.org/10.5281/zenodo.24426420},
 }
 ```
 

@@ -18,7 +18,7 @@ resource_files:
 ```{=html}
 <div class="qv-dois">
   <a href="https://doi.org/10.32614/CRAN.package.qviewparsR"><span>CRAN DOI</span> 10.32614/CRAN.package.qviewparsR</a>
-  <a href="https://doi.org/10.5281/zenodo.21395352"><span>Zenodo DOI · v1.0.0</span> 10.5281/zenodo.21395352</a>
+  <a href="https://doi.org/10.5281/zenodo.24426420"><span>Zenodo DOI · v1.1.0</span> 10.5281/zenodo.24426420</a>
 </div>
 ```
 
@@ -373,14 +373,14 @@ To cite a specific archived source snapshot instead, use the Zenodo
 software DOI:
 
 ```bibtex
-@software{heller_2026_21395352,
+@software{heller_2026_24426420,
   author    = {Heller, R. and Mannes, M.},
   title     = {qviewparsR: Read .Q-View Multiplex ELISA Project Files},
-  month     = jul,
+  month     = dec,
   year      = 2026,
   publisher = {Zenodo},
-  version   = {1.0.0},
-  doi       = {10.5281/zenodo.21395352},
-  url       = {https://doi.org/10.5281/zenodo.21395352},
+  version   = {1.1.0},
+  doi       = {10.5281/zenodo.24426420},
+  url       = {https://doi.org/10.5281/zenodo.24426420},
 }
 ```
