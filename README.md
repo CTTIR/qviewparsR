@@ -28,8 +28,10 @@ for those dependencies (see the platform notes below).
 database driver, and no system libraries — so it installs the same way on
 **Windows, macOS, and Linux**. The package requires **R >= 4.1.0** and its declared R dependencies.
 
-The 1.1.0 reliability changes described here are not yet on CRAN. Use the
-GitHub installation below until CRAN lists version 1.1.0 or later.
+For the reliability changes in version 1.1.0, download
+`qviewparsR_1.1.0.tar.gz` from [Zenodo](https://doi.org/10.5281/zenodo.24426420).
+After installing the dependencies, run `R CMD INSTALL qviewparsR_1.1.0.tar.gz`
+from the download directory.
 
 Install the released version from
 [CRAN](https://CRAN.R-project.org/package=qviewparsR):
@@ -257,7 +259,8 @@ returned object.
 
 ## Citation
 
-If you use `qviewparsR` in academic work, please cite the CRAN release.
+For version 1.1.0, cite the [Zenodo archive](https://doi.org/10.5281/zenodo.24426420).
+For the CRAN package, use the CRAN DOI and the version you installed.
 `CITATION.cff` uses the Zenodo concept DOI, which always resolves to the
 latest archived release. The Zenodo citation below identifies version 1.1.0.
 For an unreleased source snapshot, also record its Git commit.
@@ -265,7 +268,7 @@ For an unreleased source snapshot, also record its Git commit.
 > Heller R, Mannes M (2026). _qviewparsR: Read .Q-View Multiplex ELISA
 > Project Files_.
 > [doi:10.32614/CRAN.package.qviewparsR](https://doi.org/10.32614/CRAN.package.qviewparsR).
-> R package version 1.1.0,
+> R package version 1.0.0,
 > <https://CRAN.R-project.org/package=qviewparsR>.
 
 BibTeX:
@@ -275,14 +278,13 @@ BibTeX:
   title  = {qviewparsR: Read .Q-View Multiplex ELISA Project Files},
   author = {R. Heller and M. Mannes},
   year   = {2026},
-  note   = {R package version 1.1.0},
+  note   = {R package version 1.0.0},
   doi    = {10.32614/CRAN.package.qviewparsR},
   url    = {https://CRAN.R-project.org/package=qviewparsR},
 }
 ```
 
-To cite a specific archived source snapshot instead, use the Zenodo
-software DOI:
+Zenodo archived version 1.1.0 on 21 December 2026.
 
 ```bibtex
 @software{heller_2026_24426420,
